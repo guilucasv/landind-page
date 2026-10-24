@@ -1,708 +1,1615 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Danielle Ferreira | Emagrecimento com Saúde</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Metatags Principais & E-E-A-T -->
+    <title>Danielle Ferreira | Nutricionista Clínica e Esportiva em Goiânia</title>
+    <meta name="description"
+        content="Consulta nutricional presencial em Goiânia (Bueno/Marista) e on-line. Emagrecimento, performance esportiva, manejo do lipedema e suporte cirúrgico. Agende sua consulta.">
+    <link rel="canonical" href="https://danielleferreiranutri.netlify.app/">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="author" content="Dra. Danielle Ferreira - CRN-1">
+    <meta name="theme-color" content="#384838">
+    <meta name="geo.region" content="BR-GO">
+    <meta name="geo.placename" content="Goiânia">
+    <meta name="geo.position" content="-16.6869;-49.2648">
+    <meta name="ICBM" content="-16.6869, -49.2648">
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://danielleferreiranutri.netlify.app/">
+    <meta property="og:site_name" content="Dra. Danielle Ferreira Nutrição Clínica & Esportiva">
+    <meta property="og:title" content="Danielle Ferreira | Nutricionista Clínica e Esportiva em Goiânia">
+    <meta property="og:description"
+        content="Consulta nutricional presencial em Goiânia (Bueno/Marista) e on-line. Emagrecimento, performance esportiva, manejo do lipedema e suporte cirúrgico. Agende sua consulta.">
+    <meta property="og:image" content="https://danielleferreiranutri.netlify.app/img/nutricionista.jpg">
+    <meta property="og:image:alt" content="Dra. Danielle Ferreira - Nutricionista Clínica e Esportiva em Goiânia">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Danielle Ferreira | Nutricionista Clínica e Esportiva em Goiânia">
+    <meta name="twitter:description"
+        content="Consulta nutricional presencial em Goiânia (Bueno/Marista) e on-line. Emagrecimento, performance esportiva, manejo do lipedema e suporte cirúrgico. Agende sua consulta.">
+    <meta name="twitter:image" content="https://danielleferreiranutri.netlify.app/img/nutricionista.jpg">
+    <meta name="twitter:image:alt" content="Dra. Danielle Ferreira - Nutricionista em Goiânia">
+
+    <!-- Preconnect & Otimização de Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Dados Estruturados Ricos (JSON-LD - Schema.org E-E-A-T) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": ["MedicalBusiness", "Nutritionist"],
+          "@id": "https://danielleferreiranutri.netlify.app/#organization",
+          "name": "Danielle Ferreira Nutricionista Clínica & Esportiva",
+          "legalName": "Danielle Ferreira Nutrição Clínica e Esportiva",
+          "url": "https://danielleferreiranutri.netlify.app",
+          "logo": "https://danielleferreiranutri.netlify.app/img/nutricionista.jpg",
+          "image": "https://danielleferreiranutri.netlify.app/img/nutricionista.jpg",
+          "description": "Consulta nutricional presencial em Goiânia (Bueno/Marista/Aeroporto) e telemedicina no Brasil e exterior. Emagrecimento sustentável, performance esportiva, manejo do lipedema e suporte cirúrgico pré e pós-operatório.",
+          "telephone": "+5562993037095",
+          "priceRange": "$$",
+          "currenciesAccepted": "BRL",
+          "paymentAccepted": "Cash, Credit Card, Debit Card, Pix",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Av. Dr. Ismerino Soares de Carvalho, 595",
+            "addressLocality": "Goiânia",
+            "addressRegion": "GO",
+            "postalCode": "74075-040",
+            "addressCountry": "BR"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -16.6869,
+            "longitude": -49.2648
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Goiânia"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Goiás"
+            },
+            {
+              "@type": "Country",
+              "name": "Brasil"
+            }
+          ],
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "08:00",
+              "closes": "19:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "Saturday",
+              "opens": "08:00",
+              "closes": "12:00"
+            }
+          ],
+          "medicalSpecialty": [
+            "DietNutrition",
+            "SportsNutrition",
+            "WomenHealth"
+          ],
+          "hasCredential": {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "Professional License",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Conselho Regional de Nutricionistas da 1ª Região (CRN-1)"
+            }
+          },
+          "availableService": [
+            {
+              "@type": "MedicalProcedure",
+              "name": "Consulta Presencial em Goiânia (Bioimpedância e Plano Individualizado)",
+              "description": "Consulta clínica completa no consultório com bioimpedância tetrapolar, anamnese aprofundada, análise laboratorial e planejamento dietético individualizado."
+            },
+            {
+              "@type": "MedicalProcedure",
+              "name": "Consulta On-line / Teleconsulta Nutricional (Brasil e Exterior)",
+              "description": "Acompanhamento nutricional estruturado via telemedicina para pacientes em todo o Brasil e no exterior, com adaptação a ingredientes locais e fuso horário."
+            },
+            {
+              "@type": "MedicalProcedure",
+              "name": "Protocolo de Emagrecimento Sustentável & Recomposição Corporal",
+              "description": "Estratégia nutricional focada na preservação da taxa metabólica basal, equilíbrio de saciedade e perda de gordura sem reganho."
+            },
+            {
+              "@type": "MedicalProcedure",
+              "name": "Nutrição Especializada em Manejo do Lipedema e Saúde da Mulher",
+              "description": "Protocolos anti-inflamatórios voltados para a redução de dor, controle de edema e modulação hormonal nas diferentes fases da mulher."
+            },
+            {
+              "@type": "MedicalProcedure",
+              "name": "Acompanhamento Nutricional Pré e Pós-Operatório (Cirurgia Plástica)",
+              "description": "Preparação celular e suporte nutricional intensivo para otimização do reparo tecidual, síntese de colágeno e redução de seroma e edema pós-cirúrgico."
+            }
+          ],
+          "sameAs": [
+            "https://www.instagram.com/danielleferreiranutri/",
+            "https://wa.me/5562993037095"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://danielleferreiranutri.netlify.app/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Como é estruturada a consulta inicial?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A primeira consulta tem duração dedicada à investigação aprofundada. Realizamos uma anamnese clínica completa que contempla histórico patológico, sintomas gastrointestinais, padrão de sono, nível de atividade física, rotina de trabalho e preferências alimentares. Avaliamos exames de sangue recentes (ou solicitamos parâmetros pertinentes) para que a prescrição seja assertiva e biologicamente coerente com suas necessidades."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "O plano alimentar é entregue de imediato ou construído individualmente?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O planejamento nutricional é elaborado de forma individualizada. Embora as diretrizes centrais e primeiras orientações sejam alinhadas durante o atendimento, o plano definitivo é refinado e disponibilizado após a consolidação das informações coletadas e cálculos metabólicos específicos, garantindo precisão matemática e viabilidade prática."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Como funciona o acompanhamento on-line para pacientes residentes no exterior?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O atendimento por telemedicina é estruturado por videoconferência direta e segura. As recomendações alimentares são integralmente adaptadas ao mercado local onde o paciente vive, considerando marcas disponíveis, hábitos culturais e rotina profissional, com canal de comunicação contínuo para suporte."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "De que forma a conduta nutricional auxilia no Lipedema e no pós-operatório?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No lipedema, a conduta prioriza nutrientes e compostos bioativos com ação anti-inflamatória e antioxidante, auxiliando no controle da permeabilidade vascular e na atenuação de dores teciduais. No pós-operatório de cirurgias plásticas, o aporte proteico adequado, vitaminas específicas e minerais atuam diretamente na síntese de fibroblastos, modulação da cicatrização e aceleração da drenagem de edemas residuais."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Existe suporte entre as consultas para dúvidas e ajustes?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim. O acompanhamento contempla canal direto de comunicação para esclarecimento de dúvidas pontuais relacionadas à execução do plano, análise de rótulos de novos produtos e ajustes necessários diante de imprevistos na rotina entre os períodos de retorno."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Como solicitar o agendamento de uma consulta?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Basta selecionar a modalidade de sua preferência (presencial ou on-line) por meio dos canais de agendamento disponíveis no site. Nossa equipe informará a disponibilidade de datas e horários, orientando sobre o envio prévio de exames laboratoriais recentes."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
+
 <body>
-    <header class="header">
-        <div class="container">
-            <div class="logo">
-                <h1>Danielle<span> Ferreira</span></h1>
-            </div>
-            <nav class="main-nav">
-                <ul>
-                    <li><a href="#home">Início</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#servicos">Serviços</a></li>
-                    <li><a href="#resultados">Resultados</a></li>
-                    <li><a href="#depoimentos">Depoimentos</a></li>
-                    <li><a href="#blog">Blog</a></li>
-                    <li><a href="#contato">Contato</a></li>
+
+    <!-- Top Announcement Bar / Credenciais Institucionais -->
+    <div class="top-bar">
+        <div class="container top-bar-container">
+            <span class="top-bar-item"><i class="fas fa-location-dot"></i> Consultório Presencial em Goiânia e
+                Acompanhamento Global</span>
+            <span class="top-bar-item"><i class="fas fa-shield-halved"></i> Prescrição Dietética Ética e Individualizada
+                (CRN-1)</span>
+            <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20informações%20sobre%20o%20agendamento%20de%20consulta."
+                target="_blank" class="top-bar-link">
+                <i class="fab fa-whatsapp"></i> (62) 99303-7095
+            </a>
+        </div>
+    </div>
+
+    <!-- Header / Navegação Institucional -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <span class="logo-title">Danielle Ferreira</span>
+                <span class="logo-subtitle">Nutrição Clínica & Esportiva</span>
+            </a>
+
+            <!-- Menu Principal -->
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Metodologia</a></li>
+                    <li><a href="#areas" class="nav-link">Especialidades</a></li>
+                    <li><a href="#feedbacks" class="nav-link">Relatos Clínicos</a></li>
+                    <li><a href="#acompanhamento" class="nav-link">Modalidades</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li class="mobile-cta">
+                        <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20solicitar%20um%20agendamento%20de%20consulta."
+                            target="_blank" class="btn btn-primary btn-full">
+                            Agendar consulta
+                        </a>
+                    </li>
                 </ul>
             </nav>
-            <div class="cta-button">
-                <a href="#consulta" class="btn primary-btn">Agendar Consulta</a>
-            </div>
-            <div class="menu-toggle">
-                <i class="fas fa-bars"></i>
+
+            <!-- Ação do Cabeçalho -->
+            <div class="header-action">
+                <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20solicitar%20um%20agendamento%20de%20consulta."
+                    target="_blank" class="btn btn-primary header-btn" id="btn-header-agendar">
+                    Agendar consulta
+                </a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu institucional">
+                    <i class="fas fa-bars"></i>
+                </button>
             </div>
         </div>
     </header>
 
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>Emagrecimento Saudável e Duradouro</h1>
-                <p class="subtitle">Transforme sua relação com a alimentação e conquiste o corpo que você deseja com saúde e bem-estar</p>
-                <div class="hero-buttons">
-                    <a href="#consulta" class="btn primary-btn">Primeira Consulta</a>
-                    <a href="#sobre" class="btn secondary-btn">Conheça Mais</a>
-                </div>
-                <div class="hero-features">
-                    <div class="feature">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Planos personalizados</span>
-                    </div>
-                    <div class="feature">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Acompanhamento contínuo</span>
-                    </div>
-                    <div class="feature">
-                        <i class="fas fa-check-circle"></i>
-                        <span>Resultados comprovados</span>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-image">
-                <img src="img/hero-image.jpg" alt="Nutricionista e paciente">
-                <div class="hero-badge">
-                    <span>Primeira consulta com</span>
-                    <strong>20% OFF</strong>
-                </div>
-            </div>
-        </div>
-    </section>
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Nutrição Clínica & Esportiva de Alto Padrão em Goiânia<br>
+                        <span class="highlight-serif">Equilíbrio biológico, precisão metabólica e consistência a longo
+                            prazo.</span>
+                    </h1>
+                    <p class="hero-text">
+                        Prescrição dietética individualizada, orientada por evidências científicas e desenhada para
+                        respeitar a sua realidade fisiológica, profissional e pessoal. Saúde duradoura sem condutas
+                        restritivas insustentáveis.
+                    </p>
 
-    <section class="stats">
-        <div class="container">
-            <div class="stats-grid">
-                <div class="stat-item">
-                    <span class="stat-number">500+</span>
-                    <span class="stat-text">Pacientes atendidos</span>
+                    <div class="hero-actions">
+                        <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20agendar%20uma%20consulta."
+                            target="_blank" class="btn btn-primary btn-large">
+                            <span>Agendar consulta</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#sobre" class="btn btn-outline btn-large">
+                            Conhecer a metodologia clínica
+                        </a>
+                    </div>
                 </div>
-                <div class="stat-item">
-                    <span class="stat-number">95%</span>
-                    <span class="stat-text">Taxa de sucesso</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">10+</span>
-                    <span class="stat-text">Anos de experiência</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">5000+</span>
-                    <span class="stat-text">Kg eliminados</span>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <section id="sobre" class="about">
-        <div class="container">
-            <div class="about-image">
-                <img src="img/nutricionista.jpg" alt="Dra. Danielle Ferreira - Nutricionista">
-                <div class="about-experience">
-                    <span class="number">10</span>
-                    <span class="text">Anos de<br>Experiência</span>
-                </div>
-            </div>
-            <div class="about-content">
-                <div class="section-header">
-                    <span class="subtitle">Sobre Mim</span>
-                    <h2>Dra. Danielle Ferreira</h2>
-                    <p class="title-description">Nutricionista especialista em emagrecimento saudável</p>
-                </div>
-                <p>Olá! Sou Danielle Ferreira, nutricionista com mais de 10 anos de experiência dedicados ao emagrecimento saudável e reeducação alimentar. Minha missão é ajudar pessoas a transformarem suas vidas através da alimentação equilibrada, sem dietas restritivas ou soluções milagrosas.</p>
-                <p>Sou formada em Nutrição pela [inserir a faculdade], com especialização em Nutrição Esportiva e Comportamento Alimentar. Ao longo da minha carreira, desenvolvi um método próprio que combina ciência, prática clínica e acolhimento, garantindo resultados duradouros para meus pacientes.</p>
-                <div class="about-credentials">
-                    <div class="credential">
-                        <i class="fas fa-graduation-cap"></i>
-                        <div>
-                            <h4>Formação Acadêmica</h4>
-                            <p>Graduação em Nutrição - [inserir a faculdade]<br>Especialização em Nutrição Esportiva<br>Mestrado em Comportamento Alimentar</p>
-                        </div>
-                    </div>
-                    <div class="credential">
-                        <i class="fas fa-certificate"></i>
-                        <div>
-                            <h4>Certificações</h4>
-                            <p>Conselho Regional de Nutrição<br>International Society of Sports Nutrition<br>Associação Brasileira de Nutrição Funcional</p>
-                        </div>
-                    </div>
-                </div>
-                <a href="#consulta" class="btn primary-btn">Agende sua Consulta</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="approach">
-        <div class="container">
-            <div class="section-header centered">
-                <span class="subtitle">Minha Abordagem</span>
-                <h2>Emagrecimento Saudável e Sustentável</h2>
-                <p class="title-description">Conheça os pilares do meu método para transformação duradoura</p>
-            </div>
-            <div class="approach-grid">
-                <div class="approach-item">
-                    <div class="approach-icon">
-                        <i class="fas fa-clipboard-list"></i>
-                    </div>
-                    <h3>Avaliação Completa</h3>
-                    <p>Análise detalhada do seu histórico, hábitos alimentares, composição corporal e exames laboratoriais para criar um plano verdadeiramente personalizado.</p>
-                </div>
-                <div class="approach-item">
-                    <div class="approach-icon">
-                        <i class="fas fa-utensils"></i>
-                    </div>
-                    <h3>Plano Alimentar Personalizado</h3>
-                    <p>Cardápios adaptados ao seu estilo de vida, preferências e necessidades nutricionais, tornando o processo prazeroso e sustentável.</p>
-                </div>
-                <div class="approach-item">
-                    <div class="approach-icon">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <h3>Reeducação Alimentar</h3>
-                    <p>Desenvolvimento de uma nova relação com a comida, aprendendo a fazer escolhas conscientes sem restrições extremas ou culpa.</p>
-                </div>
-                <div class="approach-item">
-                    <div class="approach-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>Acompanhamento Contínuo</h3>
-                    <p>Suporte constante para ajustes, dúvidas e motivação, garantindo que você nunca se sinta sozinho durante o processo.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="servicos" class="services">
-        <div class="container">
-            <div class="section-header centered">
-                <span class="subtitle">Serviços</span>
-                <h2>Como Posso Ajudar Você</h2>
-                <p class="title-description">Conheça os serviços especializados para sua jornada de emagrecimento</p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-user"></i>
-                    </div>
-                    <h3>Consulta Individual</h3>
-                    <p>Atendimento personalizado com avaliação completa, plano alimentar individualizado e acompanhamento contínuo para resultados efetivos.</p>
-                    <ul class="service-features">
-                        <li><i class="fas fa-check"></i> Avaliação antropométrica</li>
-                        <li><i class="fas fa-check"></i> Análise de exames</li>
-                        <li><i class="fas fa-check"></i> Plano alimentar personalizado</li>
-                        <li><i class="fas fa-check"></i> Suporte via WhatsApp</li>
-                    </ul>
-                    <div class="service-price">
-                        <span>A partir de</span>
-                        <strong>R$ 250,00</strong>
-                    </div>
-                    <a href="#consulta" class="btn service-btn">Agendar</a>
-                </div>
-                <div class="service-card featured">
-                    <div class="service-tag">Mais Popular</div>
-                    <div class="service-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <h3>Programa de Emagrecimento</h3>
-                    <p>Programa completo de 3 meses com consultas quinzenais, ajustes periódicos e suporte intensivo para transformação duradoura.</p>
-                    <ul class="service-features">
-                        <li><i class="fas fa-check"></i> 6 consultas presenciais</li>
-                        <li><i class="fas fa-check"></i> Avaliações periódicas</li>
-                        <li><i class="fas fa-check"></i> Ajustes quinzenais no plano</li>
-                        <li><i class="fas fa-check"></i> Suporte diário via WhatsApp</li>
-                        <li><i class="fas fa-check"></i> Material educativo exclusivo</li>
-                    </ul>
-                    <div class="service-price">
-                        <span>Investimento</span>
-                        <strong>R$ 1.200,00</strong>
-                        <span class="installment">ou 3x de R$ 400,00</span>
-                    </div>
-                    <a href="#consulta" class="btn service-btn">Agendar</a>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-laptop"></i>
-                    </div>
-                    <h3>Consulta Online</h3>
-                    <p>Atendimento à distância com a mesma qualidade da consulta presencial, ideal para quem tem agenda apertada ou mora em outra cidade.</p>
-                    <ul class="service-features">
-                        <li><i class="fas fa-check"></i> Videoconferência de 1 hora</li>
-                        <li><i class="fas fa-check"></i> Plano alimentar digital</li>
-                        <li><i class="fas fa-check"></i> Orientações detalhadas</li>
-                        <li><i class="fas fa-check"></i> Suporte via WhatsApp</li>
-                    </ul>
-                    <div class="service-price">
-                        <span>A partir de</span>
-                        <strong>R$ 200,00</strong>
-                    </div>
-                    <a href="#consulta" class="btn service-btn">Agendar</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="resultados" class="results">
-        <div class="container">
-            <div class="section-header centered">
-                <span class="subtitle">Resultados</span>
-                <h2>Transformações Reais</h2>
-                <p class="title-description">Conheça histórias de pacientes que transformaram suas vidas</p>
-            </div>
-            <div class="results-grid">
-                <div class="result-card">
-                    <div class="result-image">
-                        <img src="img/antes-depois-1.jpg" alt="Antes e Depois - Mariana">
-                    </div>
-                    <div class="result-content">
-                        <h3>Mariana, 34 anos</h3>
-                        <div class="result-stats">
-                            <div class="stat">
-                                <span class="value">-18kg</span>
-                                <span class="label">em 6 meses</span>
-                            </div>
-                            <div class="stat">
-                                <span class="value">-12cm</span>
-                                <span class="label">de cintura</span>
-                            </div>
-                        </div>
-                        <p>"Depois de tentar várias dietas restritivas sem sucesso, encontrei na Dra. Danielle uma abordagem diferente. Aprendi a me alimentar de forma saudável sem abrir mão dos alimentos que gosto. O resultado não foi apenas estético, mas uma transformação completa na minha saúde e disposição."</p>
-                    </div>
-                </div>
-                <div class="result-card">
-                    <div class="result-image">
-                        <img src="img/antes-depois-2.jpg" alt="Antes e Depois - Maria">
-                    </div>
-                    <div class="result-content">
-                        <h3>Maria, 30 anos</h3>
-                        <div class="result-stats">
-                            <div class="stat">
-                                <span class="value">-22kg</span>
-                                <span class="label">em 8 meses</span>
-                            </div>
-                            <div class="stat">
-                                <span class="value">-15cm</span>
-                                <span class="label">de cintura</span>
-                            </div>
-                        </div>
-                        <p>"Com histórico de diabetes na família, procurei a Dra. Danielle preocupado com minha saúde. Além da perda de peso significativa, normalizei meus exames de glicemia e colesterol. O mais impressionante é que nunca me senti privado ou com fome durante o processo."</p>
-                    </div>
-                </div>
-            </div>
-            <div class="results-cta">
-                <p>Quer ser o próximo caso de sucesso?</p>
-                <a href="#consulta" class="btn primary-btn">Comece Agora</a>
-            </div>
-        </div>
-    </section>
-
-    <section id="depoimentos" class="testimonials">
-        <div class="container">
-            <div class="section-header centered">
-                <span class="subtitle">Depoimentos</span>
-                <h2>O Que Dizem Meus Pacientes</h2>
-                <p class="title-description">Experiências reais de quem transformou sua relação com a alimentação</p>
-            </div>
-            <div class="testimonials-slider">
-                <div class="testimonial-item">
-                    <div class="testimonial-rating">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p class="testimonial-text">"A abordagem da Dra. Danielle é completamente diferente de tudo que já experimentei. Ela me ensinou que emagrecer não é sobre passar fome, mas sobre fazer escolhas inteligentes. Perdi 15kg em 5 meses e, o mais importante, aprendi a manter o peso sem sofrimento."</p>
-                    <div class="testimonial-author">
-                        <div class="author-image">
-                            <img src="img/paciente-1.jpg" alt="Patrícia Mendes">
-                        </div>
-                        <div class="author-info">
-                            <h4>Patrícia Mendes</h4>
-                            <p>Paciente há 1 ano</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-item">
-                    <div class="testimonial-rating">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p class="testimonial-text">"Como atleta amador, sempre lutei para conciliar performance e perda de gordura. A Dra. Danielle criou um plano que me permitiu melhorar meu desempenho nas corridas enquanto reduzia meu percentual de gordura. Sua abordagem baseada em ciência faz toda a diferença."</p>
-                    <div class="testimonial-author">
-                        <div class="author-image">
-                            <img src="img/paciente-2.jpg" alt="Roberto Almeida">
-                        </div>
-                        <div class="author-info">
-                            <h4>Roberto Almeida</h4>
-                            <p>Paciente há 8 meses</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-item">
-                    <div class="testimonial-rating">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p class="testimonial-text">"Depois da gravidez, não conseguia voltar ao meu peso. Tentei várias dietas da moda sem sucesso. Com a Dra. Danielle, entendi que precisava de um plano personalizado que respeitasse minha rotina como mãe. Em 4 meses, voltei ao meu peso pré-gestacional e me sinto mais disposta do que nunca."</p>
-                    <div class="testimonial-author">
-                        <div class="author-image">
-                            <img src="img/paciente-3.jpg" alt="Fernanda Costa">
-                        </div>
-                        <div class="author-info">
-                            <h4>Fernanda Costa</h4>
-                            <p>Paciente há 6 meses</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="testimonial-dots">
-                <span class="dot active"></span>
-                <span class="dot"></span>
-                <span class="dot"></span>
-            </div>
-        </div>
-    </section>
-
-    <section id="blog" class="blog">
-        <div class="container">
-            <div class="section-header centered">
-                <span class="subtitle">Blog</span>
-                <h2>Dicas e Conhecimento</h2>
-                <p class="title-description">Artigos sobre nutrição, emagrecimento e bem-estar</p>
-            </div>
-            <div class="blog-grid">
-                <div class="blog-card">
-                    <div class="blog-image">
-                        <img src="img/blog-1.jpg" alt="Mitos sobre emagrecimento">
-                        <div class="blog-category">Emagrecimento</div>
-                    </div>
-                    <div class="blog-content">
-                        <h3>5 Mitos Sobre Emagrecimento que Você Precisa Parar de Acreditar</h3>
-                        <p>Descubra as verdades por trás dos mitos mais comuns que podem estar sabotando sua jornada de emagrecimento.</p>
-                        <a href="#" class="blog-link">Ler mais <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                <div class="blog-card">
-                    <div class="blog-image">
-                        <img src="img/blog-2.jpg" alt="Alimentos anti-inflamatórios">
-                        <div class="blog-category">Nutrição</div>
-                    </div>
-                    <div class="blog-content">
-                        <h3>Alimentos Anti-inflamatórios: Aliados do Emagrecimento Saudável</h3>
-                        <p>Conheça os alimentos que combatem a inflamação no organismo e como eles podem potencializar seus resultados.</p>
-                        <a href="#" class="blog-link">Ler mais <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                <div class="blog-card">
-                    <div class="blog-image">
-                        <img src="img/blog-3.jpg" alt="Jejum intermitente">
-                        <div class="blog-category">Estratégias</div>
-                    </div>
-                    <div class="blog-content">
-                        <h3>Jejum Intermitente: Funciona Mesmo? Entenda a Ciência</h3>
-                        <p>Uma análise baseada em evidências sobre o jejum intermitente e como implementá-lo de forma segura e eficaz.</p>
-                        <a href="#" class="blog-link">Ler mais <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="blog-cta">
-                <a href="#" class="btn secondary-btn">Ver Todos os Artigos</a>
-            </div>
-        </div>
-    </section>
-
-    <section id="faq" class="faq">
-        <div class="container">
-            <div class="section-header centered">
-                <span class="subtitle">Perguntas Frequentes</span>
-                <h2>Dúvidas Comuns</h2>
-                <p class="title-description">Respostas para as perguntas mais frequentes sobre o processo de emagrecimento</p>
-            </div>
-            <div class="faq-container">
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <h3>Quanto tempo leva para ver resultados?</h3>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Os resultados variam de pessoa para pessoa, mas a maioria dos pacientes começa a notar mudanças nas primeiras 2-3 semanas. Além da perda de peso, você perceberá melhorias na disposição, qualidade do sono e bem-estar geral. Para resultados significativos e duradouros, recomendo um acompanhamento mínimo de 3 meses.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <h3>Vou precisar cortar carboidratos?</h3>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Não! Minha abordagem não envolve cortar grupos alimentares. Os carboidratos são essenciais para o bom funcionamento do organismo. O segredo está na escolha dos tipos certos de carboidratos, nas quantidades adequadas para seu metabolismo e nos horários mais favoráveis para consumi-los.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <h3>Como funciona o acompanhamento?</h3>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Após a consulta inicial, estabelecemos um cronograma de retornos (geralmente quinzenais ou mensais) para avaliar seu progresso, fazer ajustes no plano alimentar e responder dúvidas. Entre as consultas, você tem suporte via WhatsApp para questões pontuais. Este acompanhamento contínuo é fundamental para garantir resultados consistentes.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <h3>Preciso tomar suplementos?</h3>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>A suplementação é recomendada apenas quando necessária, com base na sua avaliação individual e exames. Minha prioridade é sempre otimizar sua alimentação com alimentos reais. Quando indicados, os suplementos funcionam como complemento, nunca como substitutos de uma alimentação equilibrada.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <h3>Posso seguir o plano mesmo comendo fora de casa?</h3>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Absolutamente! Parte do meu trabalho é ensinar estratégias para fazer escolhas saudáveis em diferentes situações, incluindo restaurantes, viagens e eventos sociais. Você receberá orientações específicas para estas ocasiões, permitindo que mantenha seu progresso sem abrir mão da vida social.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="consulta" class="appointment">
-        <div class="container">
-            <div class="appointment-container">
-                <div class="appointment-info">
-                    <div class="section-header">
-                        <span class="subtitle">Agende Sua Consulta</span>
-                        <h2>Comece Sua Transformação</h2>
-                        <p class="title-description">Dê o primeiro passo para uma vida mais saudável</p>
-                    </div>
-                    <p>Preencha o formulário ao lado para agendar sua consulta. Entrarei em contato em até 24 horas para confirmar sua data e horário.</p>
-                    <div class="appointment-contact">
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
+                <div class="hero-media">
+                    <div class="media-frame">
+                        <img src="img/nutricionista.jpg" alt="Danielle Ferreira Nutricionista em consultório em Goiânia"
+                            class="hero-photo" fetchpriority="high" loading="eager">
+                        <div class="hero-floating-card top-card">
                             <div>
-                                <h4>Endereço</h4>
-                                <p> Av. Dr. Ismerino Soares de Carvalho, 595<br>St. Aeroporto, Goiânia - GO</p>
+                                <span class="floating-title">Rigor Metodológico</span>
+                                <span class="floating-desc">Prática baseada em evidências</span>
                             </div>
                         </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone-alt"></i>
+                        <div class="hero-floating-card bottom-card">
                             <div>
-                                <h4>Telefone</h4>
-                                <p>(62) 99303-7095</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-clock"></i>
-                            <div>
-                                <h4>Horário de Atendimento</h4>
-                                <p>Segunda a Sexta: 8h às 19h<br>Sábado: 8h às 12h</p>
+                                <span class="floating-title">Prescrição Fisiológica</span>
+                                <span class="floating-desc">Respeito à rotina e ao metabolismo</span>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="appointment-form">
-                    <form action="#" method="post">
-                        <div class="form-group">
-                            <label for="name">Nome Completo</label>
-                            <input type="text" id="name" name="name" placeholder="Digite seu nome" required>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="email">E-mail</label>
-                                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="phone">Telefone</label>
-                                <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" required>
+            </div>
+
+            <!-- Barra de Carrossel Contínuo Hero Highlights -->
+            <div class="hero-highlights-marquee">
+                <div class="marquee-track">
+                    <!-- Primeiro Bloco -->
+                    <div class="marquee-group">
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Atendimento Presencial</strong>
+                                <span>Setor Aeroporto, Goiânia</span>
                             </div>
                         </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="service">Serviço</label>
-                                <select id="service" name="service" required>
-                                    <option value="">Selecione um serviço</option>
-                                    <option value="consulta-individual">Consulta Individual</option>
-                                    <option value="programa-emagrecimento">Programa de Emagrecimento</option>
-                                    <option value="consulta-online">Consulta Online</option>
-                                </select>
-                            </div>
-                            <div class="form-group">
-                                <label for="date">Data Preferencial</label>
-                                <input type="date" id="date" name="date" required>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Atendimento On-line</strong>
+                                <span>Acompanhamento para Brasil e exterior</span>
                             </div>
                         </div>
-                        <div class="form-group">
-                            <label for="message">Mensagem (opcional)</label>
-                            <textarea id="message" name="message" rows="4" placeholder="Conte um pouco sobre seu objetivo"></textarea>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Abordagem Singular</strong>
+                                <span>Condutas individualizadas por exames</span>
+                            </div>
                         </div>
-                        <div class="form-group form-terms">
-                            <input type="checkbox" id="terms" name="terms" required>
-                            <label for="terms">Concordo com a política de privacidade</label>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Rigor Ético</strong>
+                                <span>Diretrizes do Conselho de Nutrição</span>
+                            </div>
                         </div>
-                        <button type="submit" class="btn primary-btn">Agendar Consulta</button>
-                    </form>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Emagrecimento Sustentável</strong>
+                                <span>Modulação metabólica & saciedade</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Nutrição Esportiva</strong>
+                                <span>Performance atlética & periodização</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Manejo do Lipedema</strong>
+                                <span>Condutas anti-inflamatórias clínicas</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Recomposição Corporal</strong>
+                                <span>Massa muscular & adiposidade</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Hipertrofia Muscular</strong>
+                                <span>Síntese proteica & balanço energético</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Pré e Pós-Cirúrgico</strong>
+                                <span>Reparo tecidual & recuperação</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                    </div>
+
+                    <!-- Bloco Duplicado para Loop Perfeito -->
+                    <div class="marquee-group" aria-hidden="true">
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Atendimento Presencial</strong>
+                                <span>Setor Aeroporto, Goiânia</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Atendimento On-line</strong>
+                                <span>Acompanhamento para Brasil e exterior</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Abordagem Singular</strong>
+                                <span>Condutas individualizadas por exames</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Rigor Ético</strong>
+                                <span>Diretrizes do Conselho de Nutrição</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Emagrecimento Sustentável</strong>
+                                <span>Modulação metabólica & saciedade</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Nutrição Esportiva</strong>
+                                <span>Performance atlética & periodização</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Manejo do Lipedema</strong>
+                                <span>Condutas anti-inflamatórias clínicas</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Recomposição Corporal</strong>
+                                <span>Massa muscular & adiposidade</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Hipertrofia Muscular</strong>
+                                <span>Síntese proteica & balanço energético</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                        <div class="marquee-item">
+                            <div class="marquee-text">
+                                <strong>Pré e Pós-Cirúrgico</strong>
+                                <span>Reparo tecidual & recuperação</span>
+                            </div>
+                        </div>
+                        <span class="marquee-divider">✦</span>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="contato" class="newsletter">
-        <div class="container">
-            <div class="newsletter-content">
-                <div class="section-header centered">
-                    <span class="subtitle">Newsletter</span>
-                    <h2>Receba Dicas e Novidades</h2>
-                    <p class="title-description">Inscreva-se para receber conteúdo exclusivo sobre nutrição e bem-estar</p>
+        <!-- 2. APRESENTAÇÃO & FILOSOFIA CLÍNICA (SOBRE) -->
+        <section id="sobre" class="section about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image-col">
+                        <div class="about-image-wrapper">
+                            <img src="img/hero-image.jpg" alt="Danielle Ferreira Nutricionista em consultório em Goiânia - Atendimento Clínico Individualizado"
+                                class="about-photo" loading="lazy">
+                            <div class="experience-seal">
+                                <span class="seal-number">CRN-1</span>
+                                <span class="seal-text">Exercício Ético & Clínico</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-content-col">
+                        <h2 class="section-title">
+                            Metodologia Científica e Atendimento Nutricional <span
+                                class="highlight-serif">Individualizado.</span>
+                        </h2>
+
+                        <p class="about-lead">
+                            A prática nutricional de excelência não se apoia em tabelas prontas ou promessas efêmeras.
+                            Ela nasce da investigação atenta da individualidade bioquímica, do contexto hormonal e da
+                            dinâmica real de vida de cada paciente.
+                        </p>
+
+                        <div class="about-text-blocks">
+                            <p>
+                                Sou a Dra. Danielle Ferreira, nutricionista clínica e esportiva. Minha atuação combina
+                                rigor metodológico, atualização técnica constante e escuta qualificada. O plano
+                                nutricional deve ser uma ferramenta de sustentabilidade física e clareza mental,
+                                integrando-se aos compromissos diários do indivíduo com previsibilidade e segurança.
+                            </p>
+                            <p>
+                                <strong>Por que protocolos genéricos e restrições punitivas não se sustentam:</strong> o
+                                metabolismo humano responde a estímulos fisiológicos, ambientais e emocionais complexos.
+                                Dietas hiper-restritivas e intervenções generalistas ignoram a adaptação metabólica,
+                                induzem estresse orgânico e comprometem a adesão a longo prazo. Minha conduta clínica
+                                prioriza a densidade nutricional, a modulação de parâmetros laboratoriais e a autonomia
+                                alimentar do paciente.
+                            </p>
+                        </div>
+
+                        <!-- Diferenciais Clínicos -->
+                        <div class="differentials-list">
+                            <div class="diff-item">
+
+                                <div>
+                                    <h4>Investigação Laboratorial Aprofundada</h4>
+                                    <p>Avaliação criteriosa de biomarcadores sanguíneos, perfil metabólico e carências
+                                        nutricionais específicas.</p>
+                                </div>
+                            </div>
+                            <div class="diff-item">
+                                <div>
+                                    <h4>Prescrição Dietética Flexível</h4>
+                                    <p>Adequação à rotina corporativa, viagens, preferências alimentares e compromissos
+                                        sociais.</p>
+                                </div>
+                            </div>
+                            <div class="diff-item">
+                                <div>
+                                    <h4>Conduta Baseada em Evidências</h4>
+                                    <p>Alinhamento com consensos internacionais de nutrição clínica e bioquímica
+                                        metabólica.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tagline de Conexão Elevada -->
+                        <div class="connection-quote-card">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p class="quote-text">
+                                “A biologia é particular; a conduta nutricional também deve ser. Cada plano é
+                                estruturado a partir da sua história, da sua fisiologia e dos seus objetivos reais.”
+                            </p>
+                        </div>
+
+                        <div class="about-action">
+                            <a href="#acompanhamento" class="btn btn-primary">
+                                <span>Conhecer as modalidades de atendimento</span>
+                                <i class="fas fa-arrow-down"></i>
+                            </a>
+                        </div>
+                    </div>
                 </div>
-                <form class="newsletter-form">
-                    <input type="email" placeholder="Seu melhor e-mail" required>
-                    <button type="submit" class="btn">Inscrever-se</button>
-                </form>
-                <p class="newsletter-disclaimer">Ao se inscrever, você concorda em receber meus e-mails. Você pode cancelar a inscrição a qualquer momento.</p>
             </div>
-        </div>
-    </section>
+        </section>
 
+        <!-- 3. ÁREAS DE ATUAÇÃO (ESPECIALIDADES E CONDUTAS CLÍNICAS) -->
+        <section id="areas" class="section areas-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Áreas de Atuação Clínica e Protocolos Específicos</h2>
+                    <p class="section-subtitle">
+                        Intervenções nutricionais direcionadas a necessidades fisiológicas específicas, fundamentadas em
+                        literatura clínica contemporânea.
+                    </p>
+                </div>
+
+                <div class="areas-grid">
+                    <!-- Pilar 1: Emagrecimento Sustentável — ShadowCard -->
+                    <div class="shadow-card">
+                        <div class="shadow-card-backdrop"></div>
+                        <div class="shadow-card-glow glow-1"></div>
+                        <div class="shadow-card-vertical-text">
+                            <span>BIOQUÍMICA METABÓLICA</span>
+                        </div>
+                        <div class="shadow-card-body">
+                            <h3 class="shadow-card-title">Emagrecimento Sustentável e Modulação Metabólica</h3>
+                            <span class="shadow-card-scope">Preservação da taxa metabólica basal, equilíbrio de
+                                saciedade e rotina.</span>
+                            <p class="shadow-card-desc">
+                                Manejo dietético estruturado para perda de gordura sem declínio precoce do gasto
+                                energético, mitigando adaptações hormonais que causam o reganho e consolidando
+                                consistência a longo prazo.
+                            </p>
+                        </div>
+                        <div class="shadow-card-footer">
+                            <div class="shadow-card-dots" aria-hidden="true">
+                                <span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot off"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot off"></span><span
+                                    class="dot on"></span>
+                                <span class="dot on"></span><span class="dot off"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot off"></span>
+                            </div>
+                            <div class="shadow-card-brand">
+                                <span>CONDUTA CLÍNICA</span>
+                                <span>DRA. DANIELLE</span>
+                            </div>
+                            <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20informações%20sobre%20acompanhamento%20para%20Emagrecimento%20Sustentável."
+                                target="_blank" class="shadow-card-action"
+                                aria-label="Consultar conduta clínica para Emagrecimento Sustentável">
+                                <svg aria-hidden="true" fill="none" height="12" viewBox="0 0 10 10" width="12">
+                                    <path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" stroke-width="1.3"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="shadow-card-bevel" aria-hidden="true">
+                            <div class="shadow-card-bevel-right"></div>
+                            <div class="shadow-card-bevel-bottom"></div>
+                        </div>
+                    </div>
+
+                    <!-- Pilar 2: Hipertrofia e Ganho de Massa Muscular — ShadowCard -->
+                    <div class="shadow-card">
+                        <div class="shadow-card-backdrop"></div>
+                        <div class="shadow-card-glow glow-2"></div>
+                        <div class="shadow-card-vertical-text">
+                            <span>SÍNTESE PROTEICA</span>
+                        </div>
+                        <div class="shadow-card-body">
+                            <h3 class="shadow-card-title">Hipertrofia e Desempenho Esportivo</h3>
+                            <span class="shadow-card-scope">Otimização de síntese proteica e balanço energético
+                                favorável.</span>
+                            <p class="shadow-card-desc">
+                                Planejamento periódico do consumo calórico e distribuição estratégica de aminoácidos ao
+                                longo do dia, assegurando o substrato necessário para regeneração muscular e hipertrofia
+                                tecidual com previsibilidade.
+                            </p>
+                        </div>
+                        <div class="shadow-card-footer">
+                            <div class="shadow-card-dots" aria-hidden="true">
+                                <span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot off"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot off"></span><span
+                                    class="dot on"></span>
+                                <span class="dot on"></span><span class="dot off"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot off"></span>
+                            </div>
+                            <div class="shadow-card-brand">
+                                <span>CONDUTA CLÍNICA</span>
+                                <span>DRA. DANIELLE</span>
+                            </div>
+                            <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20informações%20sobre%20acompanhamento%20para%20Hipertrofia."
+                                target="_blank" class="shadow-card-action"
+                                aria-label="Consultar conduta clínica para Hipertrofia">
+                                <svg aria-hidden="true" fill="none" height="12" viewBox="0 0 10 10" width="12">
+                                    <path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" stroke-width="1.3"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="shadow-card-bevel" aria-hidden="true">
+                            <div class="shadow-card-bevel-right"></div>
+                            <div class="shadow-card-bevel-bottom"></div>
+                        </div>
+                    </div>
+
+                    <!-- Pilar 3: Recomposição Corporal — ShadowCard -->
+                    <div class="shadow-card">
+                        <div class="shadow-card-backdrop"></div>
+                        <div class="shadow-card-glow glow-3"></div>
+                        <div class="shadow-card-vertical-text">
+                            <span>CINÉTICA NUTRICIONAL</span>
+                        </div>
+                        <div class="shadow-card-body">
+                            <h3 class="shadow-card-title">Recomposição Corporal e Densidade Muscular</h3>
+                            <span class="shadow-card-scope">Modulação concomitante de tecido adiposo e muscular
+                                esquelético.</span>
+                            <p class="shadow-card-desc">
+                                Ajuste fino de macronutrientes para otimização da composição corporal, ideal para
+                                indivíduos que buscam redução de adiposidade corporal mantendo ou desenvolvendo massa
+                                magra com precisão.
+                            </p>
+                        </div>
+                        <div class="shadow-card-footer">
+                            <div class="shadow-card-dots" aria-hidden="true">
+                                <span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot off"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot off"></span><span
+                                    class="dot on"></span>
+                                <span class="dot on"></span><span class="dot off"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot off"></span>
+                            </div>
+                            <div class="shadow-card-brand">
+                                <span>CONDUTA CLÍNICA</span>
+                                <span>DRA. DANIELLE</span>
+                            </div>
+                            <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20informações%20sobre%20acompanhamento%20para%20Recomposição%20Corporal."
+                                target="_blank" class="shadow-card-action"
+                                aria-label="Consultar conduta clínica para Recomposição Corporal">
+                                <svg aria-hidden="true" fill="none" height="12" viewBox="0 0 10 10" width="12">
+                                    <path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" stroke-width="1.3"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="shadow-card-bevel" aria-hidden="true">
+                            <div class="shadow-card-bevel-right"></div>
+                            <div class="shadow-card-bevel-bottom"></div>
+                        </div>
+                    </div>
+
+                    <!-- Pilar 4: Performance e Nutrição Esportiva — ShadowCard -->
+                    <div class="shadow-card">
+                        <div class="shadow-card-backdrop"></div>
+                        <div class="shadow-card-glow glow-4"></div>
+                        <div class="shadow-card-vertical-text">
+                            <span>PERIODIZAÇÃO ATLETA</span>
+                        </div>
+                        <div class="shadow-card-body">
+                            <h3 class="shadow-card-title">Performance Esportiva & Periodização Nutricional</h3>
+                            <span class="shadow-card-scope">Disponibilidade energética, modulação de fadiga e
+                                recuperação.</span>
+                            <p class="shadow-card-desc">
+                                Estratégias de periodização nutricional ajustadas aos ciclos de treino e prova, com foco
+                                em restauração glicogênica, hidratação intracelular e proteção celular contra estresse
+                                oxidativo.
+                            </p>
+                        </div>
+                        <div class="shadow-card-footer">
+                            <div class="shadow-card-dots" aria-hidden="true">
+                                <span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot off"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot off"></span><span
+                                    class="dot on"></span>
+                                <span class="dot on"></span><span class="dot off"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot off"></span>
+                            </div>
+                            <div class="shadow-card-brand">
+                                <span>CONDUTA CLÍNICA</span>
+                                <span>DRA. DANIELLE</span>
+                            </div>
+                            <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20informações%20sobre%20acompanhamento%20para%20Performance%20Esportiva."
+                                target="_blank" class="shadow-card-action"
+                                aria-label="Consultar conduta clínica para Performance Esportiva">
+                                <svg aria-hidden="true" fill="none" height="12" viewBox="0 0 10 10" width="12">
+                                    <path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" stroke-width="1.3"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="shadow-card-bevel" aria-hidden="true">
+                            <div class="shadow-card-bevel-right"></div>
+                            <div class="shadow-card-bevel-bottom"></div>
+                        </div>
+                    </div>
+
+                    <!-- Pilar 5: Saúde da Mulher & Manejo do Lipedema — ShadowCard -->
+                    <div class="shadow-card">
+                        <div class="shadow-card-backdrop"></div>
+                        <div class="shadow-card-glow glow-5"></div>
+                        <div class="shadow-card-vertical-text">
+                            <span>CONDUTA ANTI-INFLAMATÓRIA</span>
+                        </div>
+                        <div class="shadow-card-body">
+                            <h3 class="shadow-card-title">Saúde da Mulher e Manejo Nutricional do Lipedema</h3>
+                            <span class="shadow-card-scope">Modulação inflamatória crônica, alívio de dor e equilíbrio
+                                hormonal.</span>
+                            <p class="shadow-card-desc">
+                                Protocolos nutricionais de perfil anti-inflamatório voltados à atenuação de dor, redução
+                                de edema e suporte endócrino nas diferentes fases da mulher, com olhar especializado
+                                para o lipedema.
+                            </p>
+                        </div>
+                        <div class="shadow-card-footer">
+                            <div class="shadow-card-dots" aria-hidden="true">
+                                <span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot off"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot off"></span><span
+                                    class="dot on"></span>
+                                <span class="dot on"></span><span class="dot off"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot off"></span>
+                            </div>
+                            <div class="shadow-card-brand">
+                                <span>CONDUTA CLÍNICA</span>
+                                <span>DRA. DANIELLE</span>
+                            </div>
+                            <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20informações%20sobre%20acompanhamento%20para%20Saúde%20da%20Mulher%20e%20Lipedema."
+                                target="_blank" class="shadow-card-action"
+                                aria-label="Consultar conduta clínica para Saúde da Mulher e Lipedema">
+                                <svg aria-hidden="true" fill="none" height="12" viewBox="0 0 10 10" width="12">
+                                    <path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" stroke-width="1.3"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="shadow-card-bevel" aria-hidden="true">
+                            <div class="shadow-card-bevel-right"></div>
+                            <div class="shadow-card-bevel-bottom"></div>
+                        </div>
+                    </div>
+
+                    <!-- Pilar 6: Pré e Pós-Operatório em Cirurgia Plástica — ShadowCard -->
+                    <div class="shadow-card">
+                        <div class="shadow-card-backdrop"></div>
+                        <div class="shadow-card-glow glow-6"></div>
+                        <div class="shadow-card-vertical-text">
+                            <span>REPARO TECIDUAL</span>
+                        </div>
+                        <div class="shadow-card-body">
+                            <h3 class="shadow-card-title">Suporte Nutricional Pré e Pós-Cirurgia Plástica</h3>
+                            <span class="shadow-card-scope">Reparo tecidual, controle de edema e síntese de
+                                colágeno.</span>
+                            <p class="shadow-card-desc">
+                                Otimização do estado nutricional prévio à cirurgia e condutas pós-cirúrgicas específicas
+                                para acelerar a cicatrização, atenuar o catabolismo proteico e minimizar complicações
+                                teciduais.
+                            </p>
+                        </div>
+                        <div class="shadow-card-footer">
+                            <div class="shadow-card-dots" aria-hidden="true">
+                                <span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot off"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot off"></span><span
+                                    class="dot on"></span>
+                                <span class="dot on"></span><span class="dot off"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot on"></span>
+                                <span class="dot off"></span><span class="dot on"></span><span
+                                    class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span
+                                    class="dot off"></span>
+                            </div>
+                            <div class="shadow-card-brand">
+                                <span>CONDUTA CLÍNICA</span>
+                                <span>DRA. DANIELLE</span>
+                            </div>
+                            <a href="https://wa.me/5562993037095?text=Olá!%20Gostaria%20de%20informações%20sobre%20acompanhamento%20Pré%20e%20Pós-Operatório."
+                                target="_blank" class="shadow-card-action"
+                                aria-label="Consultar conduta clínica para Pré e Pós-Cirúrgico">
+                                <svg aria-hidden="true" fill="none" height="12" viewBox="0 0 10 10" width="12">
+                                    <path d="M2 8L8 2M8 2H3M8 2V7" stroke="currentColor" stroke-width="1.3"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="shadow-card-bevel" aria-hidden="true">
+                            <div class="shadow-card-bevel-right"></div>
+                            <div class="shadow-card-bevel-bottom"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-center-action">
+                    <a href="https://wa.me/5562993037095?text=Olá!%20Gostaria%20de%20consultar%20a%20disponibilidade%20para%20o%20meu%20objetivo%20clínico."
+                        target="_blank" class="btn btn-primary btn-large">
+                        <span>Consultar disponibilidade para o seu objetivo clínico</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. RELATOS CLÍNICOS E EXPERIÊNCIAS (FEEDBACKS ÉTICOS) -->
+        <section id="feedbacks" class="section feedbacks-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Perspectiva dos Pacientes sobre o Acompanhamento</h2>
+                    <p class="section-subtitle">
+                        Relatos de adesão, bem-estar e mudanças clínicas sustentadas ao longo do tempo.
+                    </p>
+                </div>
+
+                <div class="feedbacks-grid-three">
+                    <!-- Relato 1 — CutoutCard -->
+                    <div class="feedback-card cutout-card">
+                        <div class="cutout-card-media">
+                            <img src="img/card-metabolismo.jpg" alt="Regularidade Metabólica e Autonomia"
+                                class="cutout-card-image" loading="lazy">
+                            <div class="cutout-card-overlay"></div>
+                            <div class="cutout-card-inset-label">
+                                <span>Rotina Corporativa</span>
+                                <svg class="cutout-corner corner-bottom-right" width="32" height="32"
+                                    viewBox="0 0 200 200" aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                                <svg class="cutout-corner corner-top-left" width="32" height="32" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                            </div>
+                            <div class="cutout-card-pin">
+                                Relato Clínico
+                                <svg class="cutout-corner pin-top-left" width="24" height="24" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                                <svg class="cutout-corner pin-bottom-right" width="24" height="24" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="cutout-card-content">
+                            <h3 class="cutout-card-title">Regularidade Metabólica e Autonomia</h3>
+                            <p class="cutout-card-description">“Minha principal dificuldade sempre foi manter a
+                                consistência em meio a uma rotina corporativa intensa. O acompanhamento com a Dra.
+                                Danielle trouxe clareza: o plano foi construído considerando viagens a trabalho e
+                                compromissos externos. Além da normalização dos exames de rotina, passei a ter energia
+                                estável durante todo o dia, sem oscilações.”</p>
+                            <div class="cutout-card-footer">
+                                <div class="cutout-footer-user">
+                                    <div class="patient-avatar-gradient">MS</div>
+                                    <div class="patient-info">
+                                        <strong>M. S.</strong>
+                                        <span>Consultório Goiânia</span>
+                                    </div>
+                                </div>
+                                <div class="cutout-card-action">
+                                    <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20consultar%20sobre%20o%20acompanhamento%20clínico."
+                                        target="_blank" class="cutout-action-btn">
+                                        Saiba Mais
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Relato 2 — CutoutCard -->
+                    <div class="feedback-card cutout-card">
+                        <div class="cutout-card-media">
+                            <img src="img/card-inflamatorio.jpg" alt="Manejo Inflamatório e Alívio Clínico"
+                                class="cutout-card-image" loading="lazy">
+                            <div class="cutout-card-overlay"></div>
+                            <div class="cutout-card-inset-label">
+                                <span>Manejo do Lipedema</span>
+                                <svg class="cutout-corner corner-bottom-right" width="32" height="32"
+                                    viewBox="0 0 200 200" aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                                <svg class="cutout-corner corner-top-left" width="32" height="32" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                            </div>
+                            <div class="cutout-card-pin">
+                                Relato Clínico
+                                <svg class="cutout-corner pin-top-left" width="24" height="24" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                                <svg class="cutout-corner pin-bottom-right" width="24" height="24" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="cutout-card-content">
+                            <h3 class="cutout-card-title">Manejo Inflamatório e Alívio Clínico</h3>
+                            <p class="cutout-card-description">“O diagnóstico de lipedema exigia uma abordagem técnica
+                                que eu ainda não havia encontrado. A reestruturação alimentar com foco anti-inflamatório
+                                reduziu expressivamente a sensação de peso e edema nas pernas ao final do dia. Foi a
+                                primeira vez que me senti compreendida em minhas particularidades clínicas.”</p>
+                            <div class="cutout-card-footer">
+                                <div class="cutout-footer-user">
+                                    <div class="patient-avatar-gradient">CR</div>
+                                    <div class="patient-info">
+                                        <strong>C. R.</strong>
+                                        <span>Acompanhamento Global</span>
+                                    </div>
+                                </div>
+                                <div class="cutout-card-action">
+                                    <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20consultar%20sobre%20o%20acompanhamento%20clínico."
+                                        target="_blank" class="cutout-action-btn">
+                                        Saiba Mais
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Relato 3 — CutoutCard -->
+                    <div class="feedback-card cutout-card">
+                        <div class="cutout-card-media">
+                            <img src="img/card-esportivo.jpg" alt="Recuperação Cirúrgica e Adesão Esportiva"
+                                class="cutout-card-image" loading="lazy">
+                            <div class="cutout-card-overlay"></div>
+                            <div class="cutout-card-inset-label">
+                                <span>Cirúrgico & Esporte</span>
+                                <svg class="cutout-corner corner-bottom-right" width="32" height="32"
+                                    viewBox="0 0 200 200" aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                                <svg class="cutout-corner corner-top-left" width="32" height="32" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                            </div>
+                            <div class="cutout-card-pin">
+                                Relato Clínico
+                                <svg class="cutout-corner pin-top-left" width="24" height="24" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                                <svg class="cutout-corner pin-bottom-right" width="24" height="24" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="cutout-card-content">
+                            <h3 class="cutout-card-title">Recuperação Cirúrgica e Adesão Esportiva</h3>
+                            <p class="cutout-card-description">“Fiz o acompanhamento no preparo pré-operatório e na fase
+                                de recuperação cirúrgica. A resposta tecidual e o tempo de regressão do inchaço foram
+                                destacados inclusive pelo cirurgião responsável. Hoje mantemos o acompanhamento voltado
+                                ao treinamento resistido, com excelente rendimento físico.”</p>
+                            <div class="cutout-card-footer">
+                                <div class="cutout-footer-user">
+                                    <div class="patient-avatar-gradient">LF</div>
+                                    <div class="patient-info">
+                                        <strong>L. F.</strong>
+                                        <span>Atendimento Presencial</span>
+                                    </div>
+                                </div>
+                                <div class="cutout-card-action">
+                                    <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20consultar%20sobre%20o%20acompanhamento%20clínico."
+                                        target="_blank" class="cutout-action-btn">
+                                        Saiba Mais
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ethical-note">
+                    <i class="fas fa-circle-info"></i>
+                    <span>Em observância às determinações éticas do Conselho Federal e Regional de Nutricionistas
+                        (CFN/CRN), preservamos a identidade de nossos pacientes e não veiculamos fotografias
+                        comparativas corporais ou promessas de resultados generalizados, haja vista que a resposta
+                        biológica é estritamente individual.</span>
+                </div>
+
+                <div class="section-center-action">
+                    <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20iniciar%20meu%20acompanhamento%20nutricional."
+                        target="_blank" class="btn btn-primary btn-large">
+                        <span>Iniciar acompanhamento nutricional</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. MODALIDADES DE ATENDIMENTO -->
+        <section id="acompanhamento" class="section accompaniment-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Consulta Presencial em Goiânia e Acompanhamento On-line</h2>
+                    <p class="section-subtitle">
+                        O mesmo rigor analítico e proximidade técnica em duas opções estruturadas.
+                    </p>
+                </div>
+
+                <div class="accompaniment-grid">
+                    <!-- Modalidade 1: Consultório Goiânia — CutoutCard -->
+                    <div class="accompaniment-card cutout-card">
+                        <div class="cutout-card-media">
+                            <img src="img/hero-image.jpg" alt="Consultório Presencial de Nutrição em Goiânia - Dra. Danielle Ferreira"
+                                class="cutout-card-image" loading="lazy">
+                            <div class="cutout-card-overlay"></div>
+                            <div class="cutout-card-inset-label">
+                                <span>Setor Aeroporto</span>
+                                <svg class="cutout-corner corner-bottom-right" width="32" height="32"
+                                    viewBox="0 0 200 200" aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                                <svg class="cutout-corner corner-top-left" width="32" height="32" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                            </div>
+                            <div class="cutout-card-pin">
+                                Atendimento Presencial
+                                <svg class="cutout-corner pin-top-left" width="24" height="24" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                                <svg class="cutout-corner pin-bottom-right" width="24" height="24" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="cutout-card-content">
+                            <div class="card-header-mod">
+                                <div class="mod-icon"><i class="fas fa-building"></i></div>
+                                <div>
+                                    <span class="mod-tag">Presencial</span>
+                                    <h3 class="cutout-card-title mod-title">Consultório Goiânia</h3>
+                                </div>
+                            </div>
+
+                            <p class="cutout-card-description mod-desc">
+                                Consulta presencial no consultório localizado no Setor Aeroporto. Espaço privativo e
+                                acolhedor, planejado para escuta clínica atenta e avaliação física detalhada.
+                            </p>
+
+                            <div class="mod-features">
+                                <div class="mod-feature-item">
+                                    <i class="fas fa-check"></i>
+                                    <div>
+                                        <strong>Anamnese clínica aprofundada</strong>
+                                        <span>Mapeamento minucioso do histórico clínico, sintomas e rotina de
+                                            vida.</span>
+                                    </div>
+                                </div>
+                                <div class="mod-feature-item">
+                                    <i class="fas fa-check"></i>
+                                    <div>
+                                        <strong>Avaliação física detalhada</strong>
+                                        <span>Análise criteriosa de composição corporal e parâmetros
+                                            antropométricos.</span>
+                                    </div>
+                                </div>
+                                <div class="mod-feature-item">
+                                    <i class="fas fa-check"></i>
+                                    <div>
+                                        <strong>Interpretação de biomarcadores laboratoriais</strong>
+                                        <span>Análise de exames recentes para orientação de condutas farmacológicas ou
+                                            suplementares quando necessárias.</span>
+                                    </div>
+                                </div>
+                                <div class="mod-feature-item">
+                                    <i class="fas fa-check"></i>
+                                    <div>
+                                        <strong>Formulação dietética sob medida</strong>
+                                        <span>Planejamento estruturado e alinhado com suas preferências e metas
+                                            reais.</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="cutout-card-footer">
+                                <div class="cutout-footer-user">
+                                    <div class="patient-avatar-gradient">GYN</div>
+                                    <div class="patient-info">
+                                        <strong>Consultório Privativo</strong>
+                                        <span>Goiânia · GO</span>
+                                    </div>
+                                </div>
+                                <div class="cutout-card-action">
+                                    <a href="https://wa.me/5562993037095?text=Olá!%20Gostaria%20de%20solicitar%20agendamento%20presencial%20."
+                                        target="_blank" class="cutout-action-btn">
+                                        Solicitar Agendamento
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Modalidade 2: Telemedicina Internacional — CutoutCard -->
+                    <div class="accompaniment-card highlight-card cutout-card">
+                        <div class="cutout-card-media">
+                            <img src="img/card-telemedicina.jpg" alt="Teleconsulta Nutricional e Atendimento On-line - Dra. Danielle Ferreira"
+                                class="cutout-card-image" loading="lazy">
+                            <div class="cutout-card-overlay"></div>
+                            <div class="cutout-card-inset-label">
+                                <span>Acompanhamento Global</span>
+                                <svg class="cutout-corner corner-bottom-right" width="32" height="32"
+                                    viewBox="0 0 200 200" aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                                <svg class="cutout-corner corner-top-left" width="32" height="32" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                            </div>
+                            <div class="cutout-card-pin">
+                                Atendimento Online
+                                <svg class="cutout-corner pin-top-left" width="24" height="24" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                                <svg class="cutout-corner pin-bottom-right" width="24" height="24" viewBox="0 0 200 200"
+                                    aria-hidden="true">
+                                    <path d="M0 200C155.996 199.961 200.029 156.308 200 0V200H0Z" fill="currentColor" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="cutout-card-content">
+                            <div class="card-header-mod">
+                                <div class="mod-icon"><i class="fas fa-laptop-medical"></i></div>
+                                <div>
+                                    <span class="mod-tag">On-line</span>
+                                    <h3 class="cutout-card-title mod-title">Acompanhamento Nutricional</h3>
+                                </div>
+                            </div>
+
+                            <p class="cutout-card-description mod-desc">
+                                Consulta realizada por videoconferência com o mesmo tempo, dedicação e rigor do modelo
+                                presencial, sem comprometer a densidade diagnóstica.
+                            </p>
+
+                            <div class="mod-features">
+                                <div class="mod-feature-item">
+                                    <i class="fas fa-check"></i>
+                                    <div>
+                                        <strong>Videoconferência direta e segura</strong>
+                                        <span>Atendimento estruturado em plataforma estável e com tempo adequado de
+                                            escuta.</span>
+                                    </div>
+                                </div>
+                                <div class="mod-feature-item">
+                                    <i class="fas fa-check"></i>
+                                    <div>
+                                        <strong>Adaptação geográfica e cultural</strong>
+                                        <span>Recomendações considerando os ingredientes, marcas e hábitos do país ou
+                                            estado onde você reside.</span>
+                                    </div>
+                                </div>
+                                <div class="mod-feature-item">
+                                    <i class="fas fa-check"></i>
+                                    <div>
+                                        <strong>Flexibilidade de fusos horários</strong>
+                                        <span>Agendamentos organizados para atender brasileiros e residentes no exterior
+                                            com conveniência.</span>
+                                    </div>
+                                </div>
+                                <div class="mod-feature-item">
+                                    <i class="fas fa-check"></i>
+                                    <div>
+                                        <strong>Acesso contínuo pelo aplicativo</strong>
+                                        <span>Plano alimentar digital, orientações e canal de comunicação direto para
+                                            suporte.</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="cutout-card-footer">
+                                <div class="cutout-footer-user">
+                                    <div class="patient-avatar-gradient">TG</div>
+                                    <div class="patient-info">
+                                        <strong>Atendimento Global</strong>
+                                        <span>Brasil & Exterior</span>
+                                    </div>
+                                </div>
+                                <div class="cutout-card-action">
+                                    <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20solicitar%20agendamento%20on-line."
+                                        target="_blank" class="cutout-action-btn">
+                                        Solicitar Agendamento
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. PERGUNTAS FREQUENTES (FAQ ESTRUTURADO) -->
+        <section id="faq" class="section faq-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Perguntas Frequentes sobre a Consulta Nutricional</h2>
+                    <p class="section-subtitle">
+                        Informações objetivas sobre o funcionamento do acompanhamento clínico, procedimentos e
+                        metodologia.
+                    </p>
+                </div>
+
+                <div class="faq-accordion-list">
+                    <!-- Q1 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-q-text">Como é estruturada a consulta inicial?</span>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </button>
+                        <div class="faq-content">
+                            <p>A primeira consulta tem duração dedicada à investigação aprofundada. Realizamos uma
+                                anamnese clínica completa que contempla histórico patológico, sintomas
+                                gastrointestinais, padrão de sono, nível de atividade física, rotina de trabalho e
+                                preferências alimentares. Avaliamos exames de sangue recentes (ou solicitamos parâmetros
+                                pertinentes) para que a prescrição seja assertiva e biologicamente coerente com suas
+                                necessidades.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q2 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-q-text">O plano alimentar é entregue de imediato ou construído
+                                individualmente?</span>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </button>
+                        <div class="faq-content">
+                            <p>O planejamento nutricional é elaborado de forma individualizada. Embora as diretrizes
+                                centrais e primeiras orientações sejam alinhadas durante o atendimento, o plano
+                                definitivo é refinado e disponibilizado após a consolidação das informações coletadas e
+                                cálculos metabólicos específicos, garantindo precisão matemática e viabilidade prática.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Q3 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-q-text">Como funciona o acompanhamento on-line para pacientes residentes no
+                                exterior?</span>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </button>
+                        <div class="faq-content">
+                            <p>O atendimento por telemedicina é estruturado por videoconferência direta e segura. As
+                                recomendações alimentares são integralmente adaptadas ao mercado local onde o paciente
+                                vive, considerando marcas disponíveis, hábitos culturais e rotina profissional, com
+                                canal de comunicação contínuo para suporte.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q4 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-q-text">De que forma a conduta nutricional auxilia no Lipedema e no
+                                pós-operatório?</span>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </button>
+                        <div class="faq-content">
+                            <p>No lipedema, a conduta prioriza nutrientes e compostos bioativos com ação
+                                anti-inflamatória e antioxidante, auxiliando no controle da permeabilidade vascular e na
+                                atenuação de dores teciduais. No pós-operatório de cirurgias plásticas, o aporte
+                                proteico adequado, vitaminas específicas e minerais atuam diretamente na síntese de
+                                fibroblastos, modulação da cicatrização e aceleração da drenagem de edemas residuais.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Q5 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-q-text">Há suporte para dúvidas entre as consultas de retorno?</span>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </button>
+                        <div class="faq-content">
+                            <p>Sim. O acompanhamento contempla canal direto de comunicação para esclarecimento de
+                                dúvidas pontuais relacionadas à execução do plano, análise de rótulos de novos produtos
+                                e ajustes necessários diante de imprevistos na rotina entre os períodos de retorno.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q6 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-q-text">Como proceder para realizar o agendamento?</span>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </button>
+                        <div class="faq-content">
+                            <p>Basta selecionar a modalidade de sua preferência (presencial ou on-line) por meio dos
+                                canais de agendamento disponíveis no site. Nossa equipe informará a disponibilidade de
+                                datas e horários, orientando sobre o envio prévio de exames laboratoriais recentes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. FECHAMENTO & DECISÃO CLÍNICA -->
+        <section class="section closing-cta-section" id="agendamento">
+            <div class="container">
+                <div class="closing-cta-card">
+                    <div class="closing-glow"></div>
+                    <div class="closing-content">
+                        <div class="closing-tag">
+                            <i class="fas fa-compass"></i> Tomada de Decisão
+                        </div>
+                        <h2 class="closing-headline">
+                            Decisões consistentes para a <span class="highlight-gold">sua saúde.</span>
+                        </h2>
+                        <p class="closing-support-text">
+                            A conquista de equilíbrio metabólico, vitalidade física e autonomia alimentar não depende de
+                            esforços extremos, mas da aplicação contínua de estratégias corretas e cientificamente
+                            embasadas. Inicie o seu acompanhamento nutricional com respaldo técnico e escuta
+                            qualificada.
+                        </p>
+                        <div class="closing-actions">
+                            <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20iniciar%20meu%20acompanhamento%20nutricional."
+                                target="_blank" class="btn btn-primary btn-xl">
+                                <i class="fas fa-arrow-right"></i>
+                                <span>Iniciar acompanhamento nutricional</span>
+                            </a>
+                            <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20esclarecer%20dúvidas%20sobre%20as%20consultas."
+                                target="_blank" class="btn btn-whatsapp-secondary btn-xl">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>Esclarecer dúvidas com a recepção</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé Institucional -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <h2>Danielle<span> Ferreira</span></h2>
-                    <p>Emagrecimento saudável e duradouro</p>
-                    <div class="footer-social">
-                        <a href="https://www.instagram.com/danielleferreiranutri/" class="social-icon"><i class="fab fa-instagram"></i></a>
-                        <a href="facebook.com" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.linkedin.com/feed/" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+            <div class="footer-grid">
+                <!-- Coluna 1: Sobre & Autoridade -->
+                <div class="footer-col brand-col">
+                    <div class="footer-logo">
+                        <h3>Danielle Ferreira</h3>
+                        <span>Nutricionista Clínica & Esportiva</span>
+                    </div>
+                    <p class="footer-bio">
+                        Acompanhamento nutricional individualizado e fundamentado em evidências clínicas. Atendimento
+                        presencial no Setor Aeroporto em Goiânia (GO) e telemedicina para o Brasil e exterior.
+                    </p>
+                </div>
+
+                <!-- Coluna 2: Navegação Institucional -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">Navegação</h4>
+                    <ul class="footer-nav">
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#sobre">Metodologia</a></li>
+                        <li><a href="#areas">Especialidades</a></li>
+                        <li><a href="#feedbacks">Relatos Clínicos</a></li>
+                        <li><a href="#acompanhamento">Modalidades</a></li>
+                        <li><a href="#faq">Perguntas Frequentes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Consultório Presencial -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">Consultório Presencial</h4>
+                    <div class="footer-contact-info">
+                        <p><i class="fas fa-location-dot"></i> Av. Dr. Ismerino Soares de Carvalho, 595<br>Setor
+                            Aeroporto, Goiânia - GO, 74075-040</p>
+                        <p><i class="fab fa-whatsapp"></i> (62) 99303-7095</p>
+                        <p><i class="fas fa-clock"></i> Seg. a Sex.: 08h às 19h | Sáb.: 08h às 12h</p>
                     </div>
                 </div>
-                <div class="footer-links">
-                    <h3>Links Rápidos</h3>
-                    <ul>
-                        <li><a href="#home">Início</a></li>
-                        <li><a href="#sobre">Sobre</a></li>
-                        <li><a href="#servicos">Serviços</a></li>
-                        <li><a href="#resultados">Resultados</a></li>
-                        <li><a href="#depoimentos">Depoimentos</a></li>
-                        <li><a href="#blog">Blog</a></li>
-                        <li><a href="#contato">Contato</a></li>
-                    </ul>
-                </div>
-                <div class="footer-services">
-                    <h3>Serviços</h3>
-                    <ul>
-                        <li>Consulta Individual</li>
-                        <li>Programa de Emagrecimento</li>
-                        <li>Consulta Online</li>
-                        <li>Reeducação Alimentar</li>
-                        <li>Nutrição Esportiva</li>
-                        <li>Palestras e Workshops</li>
-                    </ul>
-                </div>
-                <div class="footer-contact">
-                    <h3>Contato</h3>
-                    <p><i class="fas fa-map-marker-alt"></i> Av. Dr. Ismerino Soares de Carvalho, 595<br>St. Aeroporto, Goiânia - GO</p>
-                    <p><i class="fas fa-phone-alt"></i> (62) 99303-7095</p>
-                    <p><i class="fas fa-envelope"></i> danielleferreira@gmail.com</p>
-                    <p><i class="fas fa-clock"></i> Segunda a Sexta: 8h às 19h<br>Sábado: 8h às 12h</p>
+
+                <!-- Coluna 4: Canais Institucionais -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">Canais Institucionais</h4>
+                    <p class="footer-social-text">Acompanhe artigos científicos e conteúdos sobre metabolismo e saúde:
+                    </p>
+                    <div class="footer-social-links">
+                        <a href="https://www.instagram.com/danielleferreiranutri/" target="_blank"
+                            rel="noopener noreferrer" class="social-btn instagram"
+                            aria-label="Acessar Instagram da profissional">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://wa.me/5562993037095" target="_blank" rel="noopener noreferrer"
+                            class="social-btn whatsapp" aria-label="Falar no WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Canal de Agendamento</span>
+                        </a>
+                    </div>
                 </div>
             </div>
+
             <div class="footer-bottom">
-                <p>&copy; 2025 Danielle Ferreira. Todos os direitos reservados.</p>
-                <div class="footer-legal">
-                    <a href="#">Termos de Uso</a>
-                    <a href="#">Política de Privacidade</a>
+                <p>&copy; 2026 Dra. Danielle Ferreira. Todos os direitos reservados.</p>
+                <div class="footer-compliance">
+                    <span>Conteúdo informativo elaborado em estrita conformidade com o Código de Ética do Nutricionista
+                        (Resolução CFN nº 599/2018). As condutas nutricionais são individualizadas e não substituem o
+                        diagnóstico médico.</span>
                 </div>
             </div>
         </div>
     </footer>
 
-    <div class="whatsapp-button">
-        <a href="https://wa.me/5562993037095" target="_blank">
+    <!-- Botão Flutuante de Atendimento -->
+    <div class="floating-whatsapp" id="floating-whatsapp">
+        <a href="https://wa.me/5562993037095?text=Olá,%20Dra.%20Danielle.%20Gostaria%20de%20esclarecer%20dúvidas%20sobre%20as%20consultas."
+            target="_blank" rel="noopener noreferrer" aria-label="Falar com a recepção no WhatsApp"
+            class="whatsapp-bubble">
             <i class="fab fa-whatsapp"></i>
+            <span class="whatsapp-tooltip">Recepção e agendamento</span>
         </a>
     </div>
 
+    <!-- Script de Interações -->
     <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Menu mobile toggle
-            const menuToggle = document.querySelector('.menu-toggle');
-            const mainNav = document.querySelector('.main-nav');
-            
-            menuToggle.addEventListener('click', function() {
-                mainNav.classList.toggle('active');
+        document.addEventListener('DOMContentLoaded', function () {
+            // Header sticky shadow on scroll
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', function () {
+                if (window.scrollY > 40) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
             });
-            
-            // Smooth scrolling for anchor links
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    
-                    const target = document.querySelector(this.getAttribute('href'));
-                    if (target) {
-                        window.scrollTo({
-                            top: target.offsetTop - 80,
-                            behavior: 'smooth'
-                        });
-                        
-                        // Close mobile menu after clicking a link
-                        if (mainNav.classList.contains('active')) {
-                            mainNav.classList.remove('active');
-                        }
+
+            // Mobile Menu Toggle
+            const menuToggle = document.getElementById('menu-toggle');
+            const mainNav = document.getElementById('main-nav');
+
+            menuToggle.addEventListener('click', function () {
+                mainNav.classList.toggle('active');
+                const isOpen = mainNav.classList.contains('active');
+                menuToggle.innerHTML = isOpen ? '<i class="fas fa-xmark"></i>' : '<i class="fas fa-bars"></i>';
+            });
+
+            // Close mobile menu when clicking nav links
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (mainNav.classList.contains('active')) {
+                        mainNav.classList.remove('active');
+                        menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
                     }
                 });
             });
-            
-            // FAQ accordion
-            const faqQuestions = document.querySelectorAll('.faq-question');
-            
-            faqQuestions.forEach(question => {
-                question.addEventListener('click', () => {
-                    const faqItem = question.parentElement;
-                    faqItem.classList.toggle('active');
+
+            // FAQ Accordion Interaction
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const trigger = item.querySelector('.faq-trigger');
+                trigger.addEventListener('click', () => {
+                    const isExpanded = item.classList.contains('active');
+
+                    // Close all other items
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.classList.remove('active');
+                            const otherTrigger = otherItem.querySelector('.faq-trigger');
+                            if (otherTrigger) otherTrigger.setAttribute('aria-expanded', 'false');
+                        }
+                    });
+
+                    // Toggle current item
+                    if (isExpanded) {
+                        item.classList.remove('active');
+                        trigger.setAttribute('aria-expanded', 'false');
+                    } else {
+                        item.classList.add('active');
+                        trigger.setAttribute('aria-expanded', 'true');
+                    }
                 });
             });
-            
-            // Testimonial slider (simple version)
-            let currentSlide = 0;
-            const testimonials = document.querySelectorAll('.testimonial-item');
-            const dots = document.querySelectorAll('.dot');
-            
-            function showSlide(index) {
-                testimonials.forEach((slide, i) => {
-                    slide.style.display = i === index ? 'block' : 'none';
-                });
-                
-                dots.forEach((dot, i) => {
-                    dot.classList.toggle('active', i === index);
-                });
-            }
-            
-            function nextSlide() {
-                currentSlide = (currentSlide + 1) % testimonials.length;
-                showSlide(currentSlide);
-            }
-            
-            // Initialize slider
-            showSlide(currentSlide);
-            
-            // Auto-advance slides every 5 seconds
-            setInterval(nextSlide, 5000);
-            
-            // Dot navigation
-            dots.forEach((dot, i) => {
-                dot.addEventListener('click', () => {
-                    currentSlide = i;
-                    showSlide(currentSlide);
+
+            // Active menu link on scroll
+            const sections = document.querySelectorAll('section[id]');
+            window.addEventListener('scroll', () => {
+                const scrollY = window.pageYOffset;
+                sections.forEach(current => {
+                    const sectionHeight = current.offsetHeight;
+                    const sectionTop = current.offsetTop - 120;
+                    const sectionId = current.getAttribute('id');
+                    const link = document.querySelector(`.nav-list a[href*="${sectionId}"]`);
+                    if (link) {
+                        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                            link.classList.add('active');
+                        } else {
+                            link.classList.remove('active');
+                        }
+                    }
                 });
             });
         });
     </script>
 </body>
+
 </html>
