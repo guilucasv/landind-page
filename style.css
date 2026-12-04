@@ -8,7 +8,7 @@
     --primary: #384838;
     --primary-dark: #253225;
     --primary-light: #506550;
-    --primary-soft: #edf2ed;
+    --primary-soft: #e6eee6;
     
     --accent: #9e8255;
     --accent-light: #c4aa7d;
@@ -17,12 +17,12 @@
     
     --bg-main: #f9f8f5;
     --bg-card: #ffffff;
-    --bg-alt: #f2f0ea;
+    --bg-alt: #eef2ec;
     --bg-dark: #1c221c;
     
-    --text-main: #1f231f;
-    --text-muted: #535c52;
-    --text-light: #7e877c;
+    --text-main: #1a1f1a;
+    --text-muted: #3d453c;
+    --text-light: #5a6359;
     --text-white: #ffffff;
     
     --border-subtle: #e3e1d7;
@@ -635,9 +635,9 @@ h1, h2, h3, h4 {
    2. SOBRE MIM / METODOLOGIA
    ========================================================================== */
 .about-section {
-    background-color: var(--bg-alt);
-    border-top: 1px solid var(--border-subtle);
-    border-bottom: 1px solid var(--border-subtle);
+    background: linear-gradient(180deg, #edf2ed 0%, #e4ece4 100%);
+    border-top: 1px solid rgba(56, 72, 56, 0.14);
+    border-bottom: 1px solid rgba(56, 72, 56, 0.14);
 }
 
 .about-grid {
@@ -858,10 +858,31 @@ h1, h2, h3, h4 {
    3. ÁREAS DE ATUAÇÃO / ESPECIALIDADES
    ========================================================================== */
 .areas-section {
-    background: linear-gradient(180deg, #f0ede6 0%, #e6e0d4 50%, #eee9e0 100%);
-    border-top: 1px solid var(--border-subtle);
-    border-bottom: 1px solid var(--border-subtle);
+    background: linear-gradient(180deg, var(--primary-dark) 0%, var(--primary) 100%);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     position: relative;
+}
+
+.areas-section .section-title {
+    color: #ffffff;
+}
+
+.areas-section .section-subtitle {
+    color: #dce5da;
+}
+
+.areas-section .section-center-action .btn-primary {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.areas-section .section-center-action .btn-primary:hover {
+    background-color: var(--accent-light);
+    border-color: var(--accent-light);
+    color: var(--primary-dark);
 }
 
 .areas-grid {
@@ -878,10 +899,10 @@ h1, h2, h3, h4 {
     position: relative;
     overflow: hidden;
     border-radius: 20px;
-    background: rgba(255, 255, 255, 0.78);
+    background: rgba(255, 255, 255, 0.94);
     backdrop-filter: blur(20px) saturate(180%);
     -webkit-backdrop-filter: blur(20px) saturate(180%);
-    border: 1px solid rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(255, 255, 255, 1);
     min-height: 420px;
     display: flex;
     flex-direction: column;
@@ -891,10 +912,8 @@ h1, h2, h3, h4 {
                 box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
                 border-color 0.3s ease,
                 background 0.3s ease;
-    box-shadow: 0 10px 30px -5px rgba(31, 35, 31, 0.08),
-                0 0 0 1px rgba(56, 72, 56, 0.08),
-                inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.95),
-                inset 0 -1px 1px 0 rgba(0, 0, 0, 0.02);
+    box-shadow: 0 14px 34px -6px rgba(15, 22, 15, 0.28),
+                0 0 0 1px rgba(255, 255, 255, 0.15);
 }
 
 .shadow-card:hover {
@@ -1141,7 +1160,7 @@ h1, h2, h3, h4 {
    4. RELATOS CLÍNICOS (FEEDBACKS ÉTICOS)
    ========================================================================== */
 .feedbacks-section {
-    background-color: var(--bg-alt);
+    background-color: var(--bg-main);
     border-top: 1px solid var(--border-subtle);
     border-bottom: 1px solid var(--border-subtle);
 }
@@ -1446,7 +1465,9 @@ h1, h2, h3, h4 {
    5. MODALIDADES DE ATENDIMENTO
    ========================================================================== */
 .accompaniment-section {
-    background-color: var(--bg-main);
+    background: linear-gradient(180deg, #edf2ed 0%, #e4ece4 100%);
+    border-top: 1px solid rgba(56, 72, 56, 0.14);
+    border-bottom: 1px solid rgba(56, 72, 56, 0.14);
 }
 
 .accompaniment-grid {
@@ -1672,7 +1693,7 @@ h1, h2, h3, h4 {
    6. PERGUNTAS FREQUENTES (FAQ ESTRUTURADO)
    ========================================================================== */
 .faq-section {
-    background-color: var(--bg-alt);
+    background-color: var(--bg-main);
     border-top: 1px solid var(--border-subtle);
     border-bottom: 1px solid var(--border-subtle);
 }
@@ -1777,7 +1798,7 @@ h1, h2, h3, h4 {
 }
 
 .closing-cta-card {
-    background: linear-gradient(135deg, #1c221c 0%, #293429 100%);
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
     border-radius: var(--radius-lg);
     padding: 4.5rem 3rem;
     text-align: center;
@@ -1785,6 +1806,7 @@ h1, h2, h3, h4 {
     box-shadow: var(--shadow-lg);
     position: relative;
     overflow: hidden;
+    border: 1px solid rgba(196, 170, 125, 0.25);
 }
 
 .closing-glow {
@@ -1849,39 +1871,41 @@ h1, h2, h3, h4 {
    Rodapé Institucional
    ========================================================================== */
 .footer {
-    background-color: var(--bg-dark);
-    color: #b3bcb0;
-    padding: 5rem 0 2rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    background: linear-gradient(180deg, var(--primary-dark) 0%, var(--bg-dark) 100%);
+    color: #dde4db;
+    padding: 5rem 0 2.25rem;
+    border-top: 2px solid var(--accent);
 }
 
 .footer-grid {
     display: grid;
-    grid-template-columns: 1.35fr 0.8fr 1.1fr 1.15fr;
-    gap: 3rem;
+    grid-template-columns: 1.25fr 0.75fr 1.25fr 1.1fr;
+    gap: 2.75rem;
+    align-items: start;
     margin-bottom: 3.5rem;
 }
 
 .brand-col .footer-logo h3 {
-    font-size: 1.55rem;
+    font-size: 1.45rem;
+    line-height: 1.25;
     color: #ffffff;
-    margin-bottom: 0.2rem;
+    margin-bottom: 0.25rem;
 }
 
 .brand-col .footer-logo span {
-    font-size: 0.78rem;
+    font-size: 0.76rem;
     text-transform: uppercase;
     letter-spacing: 1.5px;
     color: var(--accent-light);
     display: block;
-    margin-bottom: 1.25rem;
+    margin-bottom: 1.15rem;
 }
 
 .footer-bio {
-    font-size: 0.88rem;
+    font-size: 0.92rem;
     line-height: 1.65;
     margin-bottom: 1.5rem;
-    color: #9ea79c;
+    color: #d0d8ce;
 }
 
 .footer-crn-badge {
@@ -1889,16 +1913,17 @@ h1, h2, h3, h4 {
     align-items: center;
     gap: 0.5rem;
     font-size: 0.78rem;
-    background: rgba(255, 255, 255, 0.06);
+    background: rgba(255, 255, 255, 0.08);
     padding: 0.4rem 0.85rem;
     border-radius: var(--radius-sm);
     color: var(--accent-light);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(196, 170, 125, 0.25);
 }
 
 .footer-heading {
     font-family: var(--font-heading);
-    font-size: 1.15rem;
+    font-size: 1.2rem;
+    line-height: 1.3;
     color: #ffffff;
     margin-bottom: 1.25rem;
 }
@@ -1910,34 +1935,38 @@ h1, h2, h3, h4 {
 }
 
 .footer-nav a {
-    color: #9ea79c;
-    font-size: 0.9rem;
+    color: #d0d8ce;
+    font-size: 0.92rem;
+    line-height: 1.5;
 }
 
 .footer-nav a:hover {
-    color: #ffffff;
+    color: var(--accent-light);
     padding-left: 4px;
 }
 
 .footer-contact-info p {
-    font-size: 0.88rem;
+    font-size: 0.92rem;
     line-height: 1.6;
     margin-bottom: 1rem;
-    color: #9ea79c;
+    color: #d0d8ce;
     display: flex;
     align-items: flex-start;
-    gap: 0.65rem;
+    gap: 0.75rem;
 }
 
 .footer-contact-info i {
     color: var(--accent-light);
-    margin-top: 0.25rem;
+    margin-top: 0.3rem;
+    width: 1rem;
+    text-align: center;
     flex-shrink: 0;
 }
 
 .footer-social-text {
-    font-size: 0.86rem;
-    color: #9ea79c;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: #d0d8ce;
     margin-bottom: 1.25rem;
 }
 
@@ -1951,23 +1980,32 @@ h1, h2, h3, h4 {
     display: inline-flex;
     align-items: center;
     gap: 0.75rem;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 0.65rem 1.15rem;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    padding: 0.7rem 1.15rem;
     border-radius: var(--radius-sm);
     color: #ffffff;
-    font-size: 0.86rem;
+    font-size: 0.9rem;
     font-weight: 500;
 }
 
+.social-btn i {
+    color: var(--accent-light);
+    width: 1.1rem;
+    text-align: center;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
 .social-btn:hover {
-    background: rgba(255, 255, 255, 0.12);
+    background: rgba(80, 101, 80, 0.35);
+    border-color: var(--accent-light);
     transform: translateX(4px);
 }
 
-.social-btn.instagram i { color: #e1306c; }
-.social-btn.youtube i { color: #ff0000; }
-.social-btn.whatsapp i { color: #25d366; }
+.social-btn:hover i {
+    color: #ffffff;
+}
 
 .footer-bottom {
     display: flex;
@@ -1976,9 +2014,9 @@ h1, h2, h3, h4 {
     flex-wrap: wrap;
     gap: 1rem;
     padding-top: 2rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
-    font-size: 0.8rem;
-    color: #727a70;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 0.84rem;
+    color: #b4beb1;
 }
 
 .footer-compliance {
